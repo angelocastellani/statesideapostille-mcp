@@ -1,0 +1,11 @@
+{
+  "name": "statesideapostille",
+  "version": "1.0.0",
+  "description": "US document apostilles for use abroad: which office, what it needs, all-in price, order link.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "statesideapostille": {
+      "httpUrl": "https://statesideapostille.com/mcp?src=gemini"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "statesideapostille-mcp",
+  "description": "Stateside Apostille: US document apostilles for use abroad: which office, what it needs, all-in price, order link.",
+  "owner": {
+    "name": "Shoshin Labs",
+    "email": "hello@statesideapostille.com"
+  },
+  "plugins": [
+    {
+      "name": "statesideapostille",
+      "source": "./",
+      "description": "US document apostilles for use abroad: which office, what it needs, all-in price, order link.",
+      "version": "1.0.0"
+    }
+  ]
+}

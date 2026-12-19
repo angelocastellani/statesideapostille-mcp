@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "statesideapostille": {
+      "type": "http",
+      "url": "https://statesideapostille.com/mcp?src=plugin"
+    }
+  }
+}

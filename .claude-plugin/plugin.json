@@ -1,0 +1,19 @@
+{
+  "name": "statesideapostille",
+  "version": "1.0.0",
+  "description": "US document apostilles for use abroad: which office, what it needs, all-in price, order link.",
+  "author": {
+    "name": "Shoshin Labs",
+    "email": "hello@statesideapostille.com"
+  },
+  "homepage": "https://statesideapostille.com/agents",
+  "privacyPolicyUrl": "https://statesideapostille.com/privacy",
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/angelocastellani/statesideapostille-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "statesideapostille",
+    "us-apostille"
+  ]
+}
